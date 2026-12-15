@@ -1,0 +1,8 @@
+# Profile only: no advice to the model, deterministic enforcement remains.
+[llm.mcp_server]
+service_config_path = "service-direct.json"
+port = 8080
+listen_addresses = ["127.0.0.1"]
+auto_approve = false
+sandbox = "SUBPROCESS"
+profile_path = "profile.py"

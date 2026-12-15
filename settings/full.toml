@@ -1,0 +1,10 @@
+# Layers on: system prompt + appended prompt + profile + approval forms (+ RBAC)
+[llm.mcp_server]
+service_config_path = "service-direct.json"
+port = 8080
+listen_addresses = ["127.0.0.1"]
+auto_approve = false
+sandbox = "SUBPROCESS"
+system_prompt_path = "system-prompt.md"
+prompt_append_path = "prompt-append.md"
+profile_path = "profile.py"

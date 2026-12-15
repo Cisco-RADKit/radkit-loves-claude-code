@@ -1,0 +1,7 @@
+{
+  "type": "direct",
+  "username": "RADKIT_USERNAME_PLACEHOLDER",
+  "password_base64": "RADKIT_E2EE_TOKEN_BASE64_PLACEHOLDER",
+  "host": "RADKIT_HOST_PLACEHOLDER",
+  "rpc_port": 8181
+}

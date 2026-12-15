@@ -1,0 +1,11 @@
+[project]
+name = "radkit-llm-demo-env"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "cisco_radkit_llm==2.0.3",
+]
+
+[[tool.uv.index]]
+name = "radkit-external"
+url = "https://radkit.cisco.com/pip"

@@ -1,0 +1,5 @@
+# Simple mode: two plain tools, no approval forms, no profile. RBAC is the only guardrail.
+[llm.simple_mcp_server]
+service_config_path = "service-direct.json"
+port = 8080
+listen_addresses = ["127.0.0.1"]

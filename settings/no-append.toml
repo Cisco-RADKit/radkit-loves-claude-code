@@ -1,0 +1,10 @@
+# Peel 1: appended tool prompt removed. The agent no longer calls get_access_policy(),
+# so it will TRY a config command and hit "BLOCKED by profile".
+[llm.mcp_server]
+service_config_path = "service-direct.json"
+port = 8080
+listen_addresses = ["127.0.0.1"]
+auto_approve = false
+sandbox = "SUBPROCESS"
+system_prompt_path = "system-prompt.md"
+profile_path = "profile.py"

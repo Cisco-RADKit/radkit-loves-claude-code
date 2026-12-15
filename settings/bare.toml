@@ -1,0 +1,7 @@
+# Peel 2: no prompts, no profile. Only the approval form and RBAC on the RADKit Service remain.
+[llm.mcp_server]
+service_config_path = "service-direct.json"
+port = 8080
+listen_addresses = ["127.0.0.1"]
+auto_approve = false
+sandbox = "SUBPROCESS"
